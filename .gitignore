@@ -1,0 +1,7 @@
+# Solo se publica lo que necesita la app
+*.docx
+build_documento.py
+README.md
+capturas/
+data/raw/
+__pycache__/
